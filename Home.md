@@ -3,10 +3,11 @@
 Index : 
 
 1. Installation
-
- > a. Mod installation
- > b. Database Installation
- > c. Mod customisation
+<li>
+<ul>Mod installation</ul>
+<ul>Database Installation</ul>
+<ul>Mod customisation</ul>
+</li>
 
 2. Application guide
 
