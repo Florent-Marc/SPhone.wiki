@@ -1,3 +1,3 @@
-<p align="center">
-# SPHONE
-</p>
+<h1 align="center">
+SPHONE
+</h1>
