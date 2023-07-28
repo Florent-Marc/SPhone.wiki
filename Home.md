@@ -2,7 +2,7 @@
 
 Index : 
 
-1. Installation
+1. [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation)
 
 * Mod installation
 * Database Installation
