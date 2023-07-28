@@ -1,10 +1,9 @@
-# Installation 
 
-### Mod installation
+## Mod installation
 
 Pour installer le mod, rendez-vous [ici](https://github.com/Florent-Marc/SPhone/releases/). Insérez le sur le **serveur** et le **client**.
 
-### Database Installation
+## Database Installation
 
 Afin de simplifier le stockage des données, le mod nécessite la création d'une base de donnée SQL. (Pour l'installation de mysql, chercher sur internet de nombreux tutoriels existent déjà. Comme [https://dev.mysql.com/doc/refman/8.0/en/linux-installation-apt-repo.html](Celui-ci).
 
@@ -22,7 +21,7 @@ La partie URL ce complète ainsi : `mysql://[IP DU SERVEUR SQL]:[PORT DU SERVEUR
 
 `user` et `password` permettent de renseigner les identifients de connexion à la base de donnée.
 
- ### Mod customisation
+## Mod customisation
 
 Si vous souhaitez personnaliser le mod (par exemple: le nom de la ville dans l'application Météo), vous pouvez éditer les fichiers .lang du mod.
 Vous y trouverez plusieurs propriétés comme : `sphone.meteo.cityname` qui permet de modifier le nom de la ville affichée dans l'application.
