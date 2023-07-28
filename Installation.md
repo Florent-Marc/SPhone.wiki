@@ -42,4 +42,4 @@ Il suffit d'ajouter un éléments au fichier JSON ainsi :
   }
 }
 ```
-> _Note: la propriété id doit être unique._
+> _Note: la propriété `id` doit être unique._
