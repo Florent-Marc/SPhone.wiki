@@ -4,7 +4,7 @@ Index :
 
 1. [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation)
 
-* [Mod installation(https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-installation)
+* [Mod installation](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-installation)
 * [Database Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation#database-installation)
 * [Mod customisation](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-customisation)
 
