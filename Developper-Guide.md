@@ -1,0 +1,24 @@
+# Afin d'ouvrir un maximum le mod à la communauté nous avons fais en sorte que la création d'addons soit possible.
+
+## Installation
+
+Pour implémenter le mod, vous pouvez l'implémenter en tant que librairie dans votre `build.gradle`.
+```
+dependencies {
+    compile fileTree(dir: 'libs', include: '*.jar')
+}
+```
+
+### Events
+
+Afin de créer des applications, accéder aux actions des joueurs, il est possible d'utiliser des évènements mis à disposition : 
+
+### SimRegisterEvent
+
+Cet évènement est déclenché lors de l'enregistrement d'une carte SIM.
+
+| Méthode     | Valeur retournée | Description                                            |
+|-------------|------------------|--------------------------------------------------------|
+| getNumero() | String           | Le numéro de téléphone attribué à la carte SIM.        |
+| getSim()    | String           | Le numéro attribué à la carte SIM.                     |
+| getPlayer() | EntityPlayer     | Le joueur ayant déclanché la création de la carte SIM. |
