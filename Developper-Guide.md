@@ -116,3 +116,5 @@ getRoot().add(myelement);
 ``` 
 
 > à ajouter dans le GuiInit()
+
+# TODO: Classes utiles
