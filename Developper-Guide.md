@@ -27,6 +27,8 @@ Cet évènement est déclenché lors de l'enregistrement d'une carte SIM.
 
 Cet évènement est déclanché lors de l'initialisation des applications.
 > :warning: Client only
+
+
 | Méthode                | Valeur retournée     | Description                                                            |
 |------------------------|----------------------|------------------------------------------------------------------------|
 | getApps()              | List<AppManager.App> | Liste des applications enregistrées.                                   |
