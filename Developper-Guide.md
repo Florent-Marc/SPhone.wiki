@@ -22,3 +22,24 @@ Cet évènement est déclenché lors de l'enregistrement d'une carte SIM.
 | getNumero() | String           | Le numéro de téléphone attribué à la carte SIM.        |
 | getSim()    | String           | Le numéro attribué à la carte SIM.                     |
 | getPlayer() | EntityPlayer     | Le joueur ayant déclanché la création de la carte SIM. |
+
+### InitAppEvent
+
+Cet évènement est déclanché lors de l'initialisation des applications.
+> :warning: Client only
+| Méthode                | Valeur retournée     | Description                                                            |
+|------------------------|----------------------|------------------------------------------------------------------------|
+| getApps()              | List<AppManager.App> | Liste des applications enregistrées.                                   |
+| addApp(AppManager.App) | N/A                  | Permet d'enregistrer une application personalisée (voir documentation) |
+
+**Exemple :**
+```
+        event.getApps().add(new AppManager.App(() -> new GuiCalculator(new GuiHome().getGuiScreen()).getGuiScreen(),
+                new ResourceLocation(SPhone.MOD_ID, "textures/ui/icons/calculator.png"),
+                "Calculatrice",
+                "1.0",
+                false,
+                false,
+                null
+        ));
+```
