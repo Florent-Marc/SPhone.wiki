@@ -65,3 +65,51 @@ Cet évènement est appellé lorsqu'un joueur quitte un appel.
 |-----------------|------------------|------------------------------------|
 | getPlayer()     | EntityPlayer     | Joueur cible.                      |
 | getCallNumber() | String           | Numéro de la personne qui appelle. |
+
+## Création d'une application
+
+Afin de créer une application, vous pouvez créer une classe qui hérite de `GuiBase`.
+
+### Le constructeur
+Voici un constructeur exemple : la classe GuiBase prend en argument le menu qu'il va afficher lorsr
+```
+    public GuiCalculator(GuiScreen parent) {
+        super(parent);
+    }
+```
+
+### Initialisation du Gui
+
+Afin d'afficher du contenu dans votre Gui il faut utiliser la méthode GuiInit() 
+Voici un exemple : 
+```
+    @Override
+    public void GuiInit() {
+        super.GuiInit();
+
+        add(this.getRoot());
+      
+
+    } 
+```
+
+Cet exemple va simplement afficher la base du téléphone.
+
+Vous pouvez ajouter vos propres feuilles de style ainsi : 
+
+```
+    public List<ResourceLocation> getCssStyles() {
+        List<ResourceLocation> styles = new ArrayList<>();
+        styles.add(super.getCssStyles().get(0));
+        styles.add(new ResourceLocation("sphone:css/calculator.css"));
+        return styles;
+    }
+``` 
+
+Si vous souhaitez ajouter des éléments personnalisés ainsi : 
+
+```
+getRoot().add(myelement);
+``` 
+
+> à ajouter dans le GuiInit()
