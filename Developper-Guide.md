@@ -95,6 +95,8 @@ Voici un exemple :
 
 Cet exemple va simplement afficher la base du téléphone.
 
+### Feuille de style
+
 Vous pouvez ajouter vos propres feuilles de style ainsi : 
 
 ```
@@ -105,6 +107,7 @@ Vous pouvez ajouter vos propres feuilles de style ainsi :
         return styles;
     }
 ``` 
+### Éléments personnalisés
 
 Si vous souhaitez ajouter des éléments personnalisés ainsi : 
 
