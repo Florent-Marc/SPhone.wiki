@@ -45,3 +45,23 @@ Cet évènement est déclanché lors de l'initialisation des applications.
                 null
         ));
 ```
+
+### CallEvent
+
+* CallEvent.JoinCall
+
+Cet évènement est appellé lorsqu'un joueur rejoint un appel.
+
+| Méthode         | Valeur retournée | Description                        |
+|-----------------|------------------|------------------------------------|
+| getPlayer()     | EntityPlayer     | Joueur cible.                      |
+| getCallNumber() | String           | Numéro de la personne qui appelle. |
+
+* CallEvent.LeaveCall
+
+Cet évènement est appellé lorsqu'un joueur quitte un appel.
+
+| Méthode         | Valeur retournée | Description                        |
+|-----------------|------------------|------------------------------------|
+| getPlayer()     | EntityPlayer     | Joueur cible.                      |
+| getCallNumber() | String           | Numéro de la personne qui appelle. |
