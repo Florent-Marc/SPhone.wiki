@@ -32,13 +32,13 @@ Il suffit d'ajouter un éléments au fichier JSON ainsi :
 
 ```
 {
-  "backgrounds":{
+  "backgrounds":[
       {
-          "id":"exemple"
-          "name":"Exemple"
+          "id":"exemple",
+          "name":"Exemple",
           "location":"exemple.png"
       }
-  }
+  ]
 }
 ```
 > _Note: la propriété `id` doit être unique._
