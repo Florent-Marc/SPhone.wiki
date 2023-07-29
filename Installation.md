@@ -40,5 +40,5 @@ Il suffit d'ajouter un éléments au fichier JSON ainsi :
   ]
 }
 ```
-L'image est récupérée ainsi : `assets/sphone/textures/ui/background/[ID].png`
+L'image doit être sithuée ainsi : `assets/sphone/textures/ui/background/[ID].png`
 > _Note: la propriété `id` doit être unique._
