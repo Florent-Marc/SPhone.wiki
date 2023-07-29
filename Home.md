@@ -10,4 +10,4 @@ Index :
 
 2. Application guide
 
-3. Developper guide
+3. [Developper guide](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide)
