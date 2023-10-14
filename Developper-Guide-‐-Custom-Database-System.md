@@ -1,6 +1,6 @@
 # Ajout de système de base de donnée personnalisé
 
-Si vous souhaitez ajouter votre système de base de donnée personnalisé, cela est réalisable.
+Si vous souhaitez ajouter votre système de base de donnée personnalisé, cela est ~réalisable~.
 _WIP, Non disponible_
 
 ## 1. Enregistrer votre nouveau type de base de donnée 
