@@ -136,5 +136,5 @@ Exemple :
 public class GuiSettingList extends GuiBase {
     ...
 }
-
+```
 # TODO: Classes utiles
