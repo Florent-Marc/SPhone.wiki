@@ -117,4 +117,24 @@ getRoot().add(myelement);
 
 > à ajouter dans le GuiInit()
 
+### L'interface @AppDetails
+
+Cette interface à préciser dans le GUI associé à une application. Il est optionnel mais recommandé. Il permet de cacher une application du menu (application de développement par exemple). Mais également de rendre une application téléchargeable (quand il y aura un store).
+
+Définition de AppType : 
+
+| Valeur       	| Signification                                      	|
+|--------------	|----------------------------------------------------	|
+| SYSTEM       	| Application impossible à désinstaller.             	|
+| DEFAULT      	| Application présente par défaut dans le téléphone. 	|
+| DOWNLOADABLE 	| Application téléchargeable dans le store.          	|
+
+Exemple : 
+
+```
+@AppDetails(type = AppType.SYSTEM)
+public class GuiSettingList extends GuiBase {
+    ...
+}
+
 # TODO: Classes utiles
