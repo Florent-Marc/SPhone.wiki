@@ -5,21 +5,31 @@ Pour installer le mod, rendez-vous [ici](https://github.com/Florent-Marc/SPhone/
 
 ## Database Installation
 
-Afin de simplifier le stockage des données, le mod nécessite la création d'une base de donnée SQL. (Pour l'installation de mysql, chercher sur internet de nombreux tutoriels existent déjà. Comme [Celui-ci](https://dev.mysql.com/doc/refman/8.0/en/linux-installation-apt-repo.html).
+Afin de simplifier le stockage des données, le mod nécessite la création d'une base de donnée. Plusieurs options s'offrent à vous, vous pouvez connecter le mod à une base de donnée SQL, utiliser du sqlite pour un fonctionnement local. À l'avenir l'usage de MongoDB est prévu.
+
 
 Afin d'établir la connexion entre la base donnée et le serveur, le mod va créer un fichier [bdd.properties](https://github.com/Florent-Marc/SPhone/blob/main/run/bdd.properties). 
 
-En voici un exemple : 
+
+Pour MySQL, les propriétés `url`, `user` et `password` (voir exemple). (Pour l'installation de mysql, chercher sur internet de nombreux tutoriels existent déjà. Comme [Celui-ci](https://dev.mysql.com/doc/refman/8.0/en/linux-installation-apt-repo.html).
+
+Voici un exemple pour MySQL: 
 
 ```
-url=jdbc:mysql://127.0.0.1:3306/phone?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true
-user=root
+dbtype=mysql
+url=jdbc:mysql://[IP DE LA BDD]:[PORT DE LA BDD]/[NOM DE LA BDD]?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true
+user=
 password=
 ```
-
-La partie URL ce complète ainsi : `mysql://[IP DU SERVEUR SQL]:[PORT DU SERVEUR]/[NOM DE LA BASE DE DONNÉE]?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true`.
-
 `user` et `password` permettent de renseigner les identifients de connexion à la base de donnée.
+
+Et voici un exemple pour SQLITE :
+
+```
+dbtype=sqlite
+```
+*Le mod va automatiquement créer un fichier `sphone.db`. Si vous voulez éditer ce fichier différents logiciels sont disponible : [DB Browser for SQLITE](https://sqlitebrowser.org).*
+> ⚠️ À vos risques et périls d'utiliser SQLITE.
 
 ## Mod customisation
 
