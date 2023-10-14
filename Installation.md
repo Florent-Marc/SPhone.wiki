@@ -37,7 +37,7 @@ Si vous souhaitez personnaliser le mod (par exemple: le nom de la ville dans l'a
 Vous y trouverez plusieurs propriétés comme : `sphone.meteo.cityname` qui permet de modifier le nom de la ville affichée dans l'application.
 
 _(WIP)_
-Il est possible d'ajouter des fonds d'écran en éditant le fichier backgrounds.json dans `assets/sphone/ui/backgrounds/backgrounds.json`
+- Il est possible d'ajouter des fonds d'écran en éditant le fichier backgrounds.json dans `assets/sphone/ui/backgrounds/backgrounds.json`
 Il suffit d'ajouter un éléments au fichier JSON ainsi : 
 
 ```
@@ -51,4 +51,10 @@ Il suffit d'ajouter un éléments au fichier JSON ainsi :
 }
 ```
 L'image doit être sithuée ainsi : `assets/sphone/textures/ui/background/[ID].png`
+
+
+- Vous pouvez changer le format de l'heure indiqué ici : ![image](https://github.com/Florent-Marc/SPhone/assets/52745120/522b1940-6efd-4fcf-90f2-2d40c903c716)
+
+en modifiant dans le fichier .lang la valeur `sphone.timeformat`.
+
 > _Note: la propriété `id` doit être unique._
