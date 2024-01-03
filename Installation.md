@@ -20,6 +20,7 @@ dbtype=mysql
 url=jdbc:mysql://[IP DE LA BDD]:[PORT DE LA BDD]/[NOM DE LA BDD]?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true
 user=
 password=
+dbtype=mysql
 ```
 `user` et `password` permettent de renseigner les identifients de connexion à la base de donnée.
 
