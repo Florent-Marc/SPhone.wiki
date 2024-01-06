@@ -51,7 +51,7 @@ Il suffit d'ajouter un éléments au fichier JSON ainsi :
   ]
 }
 ```
-L'image doit être sithuée ainsi : `assets/sphone/textures/ui/background/[ID].png`
+L'image doit être située ainsi : `assets/sphone/textures/ui/background/[ID].png`
 
 
 - Vous pouvez changer le format de l'heure indiqué ici : <img src="https://github.com/Florent-Marc/SPhone/assets/52745120/522b1940-6efd-4fcf-90f2-2d40c903c716" height="50px">
