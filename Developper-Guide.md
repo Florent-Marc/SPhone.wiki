@@ -25,7 +25,7 @@ Cet évènement est déclenché lors de l'enregistrement d'une carte SIM.
 
 ### InitAppEvent
 
-Cet évènement est déclanché lors de l'initialisation des applications.
+Cet évènement est déclenché lors de l'initialisation des applications.
 > :warning: Client only
 
 
