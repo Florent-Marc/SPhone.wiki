@@ -16,7 +16,6 @@ Pour MySQL, les propriétés `url`, `user` et `password` (voir exemple). (Pour l
 Voici un exemple pour MySQL: 
 
 ```
-dbtype=mysql
 url=jdbc:mysql://[IP DE LA BDD]:[PORT DE LA BDD]/[NOM DE LA BDD]?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true
 user=
 password=
