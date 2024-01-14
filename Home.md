@@ -3,5 +3,5 @@
 Select your language : 
 
 
-* [En](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-installation)
-* [Fr](https://github.com/Florent-Marc/SPhone/wiki/Installation#database-installation)
+* [En](https://github.com/Florent-Marc/SPhone/wiki/Wifi-en)
+* [Fr](https://github.com/Florent-Marc/SPhone/wiki/Wifi-fr)
