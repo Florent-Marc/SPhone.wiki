@@ -1,1 +1,14 @@
-jk
+Bienvenue sur le Wiki de SPhone.
+
+Index :
+
+1. [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation)
+
+   * [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-installation)
+   * [Installation de la base de données](https://github.com/Florent-Marc/SPhone/wiki/Installation#database-installation)
+   * [Customisation](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-customisation)
+
+2. Guide d'application
+
+3. [Guide du développeur](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide)
+   * [Comment ajouter un type de base de données personnalisé](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide-%E2%80%90-)
