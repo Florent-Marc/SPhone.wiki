@@ -11,4 +11,4 @@ Index:
 2. Application Guide
 
 3. [Developer Guide](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide-En)
-   * [How to Add a Custom Database Type](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide-EN%E2%80%90-)
+   * [How to Add a Custom Database Type](https://github.com/Florent-Marc/SPhone/wiki/Developper-Guide%E2%80%90-)
