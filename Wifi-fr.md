@@ -2,7 +2,7 @@ Bienvenue sur le Wiki de SPhone.
 
 Index :
 
-1. [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation)
+1. [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation-fr)
 
    * [Installation](https://github.com/Florent-Marc/SPhone/wiki/Installation#mod-installation)
    * [Installation de la base de données](https://github.com/Florent-Marc/SPhone/wiki/Installation#database-installation)
