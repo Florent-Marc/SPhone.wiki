@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki de SPhone.
+Bienvenue sur le Wiki du SPhone.
 
 Index :
 
