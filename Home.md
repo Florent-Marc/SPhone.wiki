@@ -3,5 +3,5 @@
 Select your language : 
 
 
-* [En](https://github.com/Florent-Marc/SPhone/wiki/Wifi-en)
-* [Fr](https://github.com/Florent-Marc/SPhone/wiki/Wifi-fr)
+* [English 🇬🇧](https://github.com/Florent-Marc/SPhone/wiki/Wifi-en)
+* [French 🇫🇷](https://github.com/Florent-Marc/SPhone/wiki/Wifi-fr)
