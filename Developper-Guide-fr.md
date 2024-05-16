@@ -35,7 +35,7 @@ Cet évènement est déclenché lors de l'initialisation des applications.
 | addApp(AppManager.App) | N/A                  | Permet d'enregistrer une application personalisée (voir documentation) |
 
 **Exemple :**
-```
+```java
         event.getApps().add(new AppManager.App(() -> new GuiCalculator(new GuiHome().getGuiScreen()).getGuiScreen(),
                 new ResourceLocation(SPhone.MOD_ID, "textures/ui/icons/calculator.png"),
                 "Calculatrice",
