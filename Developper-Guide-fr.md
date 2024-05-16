@@ -3,7 +3,7 @@
 ## Installation
 
 Pour implémenter le mod, vous pouvez l'implémenter en tant que librairie dans votre `build.gradle`.
-```
+```java
 dependencies {
     compile fileTree(dir: 'libs', include: '*.jar')
 }
@@ -72,7 +72,7 @@ Afin de créer une application, vous pouvez créer une classe qui hérite de `Gu
 
 ### Le constructeur
 Voici un constructeur exemple : la classe GuiBase prend en argument le menu qu'il va afficher lorsr
-```
+```java
     public GuiCalculator(GuiScreen parent) {
         super(parent);
     }
@@ -82,7 +82,7 @@ Voici un constructeur exemple : la classe GuiBase prend en argument le menu qu'i
 
 Afin d'afficher du contenu dans votre Gui il faut utiliser la méthode GuiInit() 
 Voici un exemple : 
-```
+```java
     @Override
     public void GuiInit() {
         super.GuiInit();
@@ -99,7 +99,7 @@ Cet exemple va simplement afficher la base du téléphone.
 
 Vous pouvez ajouter vos propres feuilles de style ainsi : 
 
-```
+```java
     public List<ResourceLocation> getCssStyles() {
         List<ResourceLocation> styles = new ArrayList<>();
         styles.add(super.getCssStyles().get(0));
@@ -111,7 +111,7 @@ Vous pouvez ajouter vos propres feuilles de style ainsi :
 
 Si vous souhaitez ajouter des éléments personnalisés ainsi : 
 
-```
+```java
 getRoot().add(myelement);
 ``` 
 
@@ -131,7 +131,7 @@ Définition de AppType :
 
 Exemple : 
 
-```
+```java
 @AppDetails(type = AppType.SYSTEM)
 public class GuiSettingList extends GuiBase {
     ...
